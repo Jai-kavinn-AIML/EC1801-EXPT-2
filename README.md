@@ -127,9 +127,8 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
-```
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8d3e3d98-286c-42a4-8eaf-305e7638eecf" />
- ```
+ 
 # Viva-Voce Questions
 
 •	What is a logic gate?
